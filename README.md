@@ -186,7 +186,7 @@ Contributions welcome! Fork the repo, create a feature branch, and submit a PR. 
 
 ## 📞 Authors & Acknowledgments
 
-- **Primary Developer**: [Your Name] – [amirreza2002amirshahi@gmail.com](mailto:amirreza2002amirshahi@gmail.com)
+- **Primary Developer**: [Amirreza Amirshahi] – [amirreza2002amirshahi@gmail.com](mailto:amirreza2002amirshahi@gmail.com)
 - Dataset: Custom EEG recordings (anonymized).
 - Thanks to TensorFlow, Scikit-learn, and Imbalanced-learn teams for robust libraries.
 
